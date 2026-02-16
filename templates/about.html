@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About - {{ title }}</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+                'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+                sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 20px;
+        }
+        
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 16px;
+            padding: 40px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+        }
+        
+        nav {
+            margin-bottom: 30px;
+            padding-bottom: 20px;
+            border-bottom: 2px solid #f0f0f0;
+        }
+        
+        nav a {
+            color: #667eea;
+            text-decoration: none;
+            margin-right: 20px;
+            font-weight: 600;
+        }
+        
+        nav a:hover {
+            color: #764ba2;
+        }
+        
+        h1 {
+            color: #333;
+            margin-bottom: 20px;
+        }
+        
+        p {
+            color: #666;
+            line-height: 1.8;
+            margin-bottom: 15px;
+        }
+        
+        .analytics-info {
+            background: #f8f9fa;
+            padding: 20px;
+            border-radius: 8px;
+            margin-top: 30px;
+        }
+        
+        .analytics-info h3 {
+            color: #667eea;
+            margin-bottom: 10px;
+        }
+    </style>
+    
+    <!-- Vercel Web Analytics -->
+    <script>
+        window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
+    </script>
+    <script defer src="/_vercel/insights/script.js"></script>
+</head>
+<body>
+    <div class="container">
+        <nav>
+            <a href="/">Home</a>
+            <a href="/about">About</a>
+        </nav>
+        
+        <h1>About {{ title }}</h1>
+        
+        <p>
+            This is a FastAPI application with Vercel Web Analytics integration. 
+            The project demonstrates how to implement web analytics in a Python-based 
+            web application using HTML templates.
+        </p>
+        
+        <p>
+            Vercel Web Analytics tracks page views automatically without requiring 
+            any npm packages or JavaScript frameworks. The analytics script is 
+            embedded directly in the HTML, making it perfect for server-rendered 
+            Python applications.
+        </p>
+        
+        <div class="analytics-info">
+            <h3>📊 Analytics Features</h3>
+            <p>
+                <strong>Automatic Page View Tracking:</strong> Every page load is automatically tracked<br>
+                <strong>Privacy-Focused:</strong> Compliant with GDPR and privacy regulations<br>
+                <strong>Real-time Data:</strong> See visitor statistics in your Vercel dashboard<br>
+                <strong>No Cookies:</strong> Works without storing cookies on user devices
+            </p>
+        </div>
+    </div>
+</body>
+</html>
